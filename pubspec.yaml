@@ -1,0 +1,14 @@
+name: youtube_top_app
+description: Una app Flutter con integración a YouTube API.
+publish_to: 'none'
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  http: ^1.1.0
+
+flutter:
+  uses-material-design: true
